@@ -1,0 +1,13 @@
+<Solution>
+  <Project Path="AdditionMatrices/AdditionMatrices.csproj" Id="ffdda63e-1487-4cb3-b48c-7a4a6ce225b3" />
+  <Project Path="CountDuplicate/CountDuplicate.csproj" />
+  <Project Path="DeleteElement/DeleteElement.csproj" />
+  <Project Path="InsertInArray/InsertInArray.csproj" />
+  <Project Path="MatricesEqual/MatricesEqual.csproj" Id="320d6ede-fd82-4674-9312-67247d8d55dd" />
+  <Project Path="MaxMinArray/MaxMinArray.csproj" />
+  <Project Path="MultiplicationMatrices/MultiplicationMatrices.csproj" Id="d3cf3919-1a01-483a-bba7-577cda1af76d" />
+  <Project Path="OddEven/OddEven.csproj" />
+  <Project Path="SecondSmallElement/SecondSmallElement.csproj" />
+  <Project Path="SortBubble/SortBubble.csproj" Id="f71e1cf1-df59-49e4-8216-0c32dc21dd13" />
+  <Project Path="SortDescending/SortDescending.csproj" />
+</Solution>
